@@ -6,7 +6,7 @@
 </div>
 
 ## About Me
-I'm an Information Systems student with an interest in UI/UX Design, Product Design, and Information Systems Development.
+I'm an Information Systems student with an interest in UI/UX Design and Information Systems Development.
 My background in Information Systems and business operations has shaped my interest in understanding user needs, analyzing business processes, and designing practical digital solutions.
 I enjoy combining design, system analysis, and technology to solve real-world problems.
 
