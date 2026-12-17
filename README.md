@@ -21,9 +21,13 @@ I enjoy combining design, system analysis, and technology to solve real-world pr
 - Database Design & Modeling
 - System Requirements Analysis
 
-## Languages and Tools
+
+## Tools
 <p align="left">
 <a href="https://www.figma.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a>
+<a href="https://www.canva.com/" target="_blank"><img src="https://cdn.simpleicons.org/canva/00C4CC" alt="canva" width="40" height="40"/></a>
+<a href="https://affinity.studio/" target="_blank"><img src="https://cdn.simpleicons.org/affinity/222222" alt="affinity" width="40" height="40"/></a>
+<a href="https://developers.google.com/apps-script" target="_blank"><img src="https://cdn.simpleicons.org/googleappsscript/4285F4" alt="google-apps-script" width="40" height="40"/></a>
 <a href="https://draw.io/" target="_blank"><img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" alt="drawio" width="40" height="40"/></a>
 <a href="https://www.google.com/sheets/about/" target="_blank"><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="googlesheets" width="40" height="40"/></a>
 <a href="https://code.visualstudio.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/></a>
@@ -43,15 +47,8 @@ I enjoy combining design, system analysis, and technology to solve real-world pr
 ## Database
 <p align="left">
 <a href="https://www.sqlite.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="sqlite" width="40" height="40"/></a>
-<a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/></a>
+<a href="https://www.microsoft.com/en-us/sql-server" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="sqlserver" width="40" height="40"/></a>
 </p>
-
-## Selected Projects
-### BeYou Aja
-An academic multiplatform sales information system designed to support retail operations through Web Admin, Mobile Sales Assistant, and Desktop Cashier applications, integrated with a centralized REST API and database.
-### NuriShare
-An academic group project exploring a digital solution for food surplus distribution.
-### PBAD Web
 
 <div align="center">
 <p>Thanks for visiting my profile! ✨</p>
